@@ -2,10 +2,21 @@
   "profileUrl": "https://medium.com/@achintyanigam2",
   "posts": [
     {
+      "id": "post-2",
+      "title": "Building CITA: Turning Threat Intelligence into Actionable, Organisation-Specific Insights",
+      "subtitle": "How I built an AI-assisted cyber threat intelligence prototype using n8n, PostgreSQL and Gemini.",
+      "excerpt": "Cybersecurity is an information-heavy discipline. Every day, security teams are presented with new vulnerabilities, exploitation reports, threat advisories and indicators of compromise. Sources such as CISA’s Known Exploited Vulnerabilities (KEV) catalogue make this information readily accessible. However, having access to threat intelligence doesn’t necessarily mean knowing what to do with it.",
+      "publishDate": "Dec 2026",
+      "readTime": "6 min read",
+      "tags": ["n8n", "LLM", "Threat Intelligence", "Cybersecurity"],
+      "coverImage": "/medium/cita.png",
+      "link": "https://medium.com/@achintyanigam2/building-cita-turning-threat-intelligence-into-actionable-organisation-specific-insights-ed97071b3c55?postPublishedType=initial"
+    },
+    {
       "id": "post-1",
       "title": "Building SentinelID: Secure Document Management, AWS and API Security Testing",
       "subtitle": "How I built and tested SentinelID for Security Bugs",
-      "excerpt": "Building an application is one thing. Building an application while thinking about how someone might misuse it is another.",
+      "excerpt": "Building an application is one thing. Building an application while thinking about how someone might misuse it is another. Over the past few weeks, I worked on SentinelID, a security-focused document management application built using Next.js and AWS. The goal wasn’t simply to create a platform where users could upload and download files. I wanted to explore how authentication, authorization, cloud infrastructure, secure storage, and audit logging could come together in a practical application.",
       "publishDate": "Nov 2026",
       "readTime": "14 min read",
       "tags": ["Amazon Cognito", "AWS", "API Security", "Cloud Security"],
