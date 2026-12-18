@@ -119,7 +119,7 @@ const Profile = () => {
           <li>&#8226; Cloud security, SOC operations, full-stack development</li>
         </motion.ul>
 
-        <motion.p variants={itemVariants} className='font-mono lg:text-xl text-sm leading-relaxed'>
+        <motion.p variants={itemVariants} className='hidden lg:block font-mono text-xl leading-relaxed'>
           <br />
           I'm a cryptography researcher and full-stack studying at
           MTU Cork for my MSc in Cybersecurity, with a background that spans security research,
@@ -138,7 +138,9 @@ const Profile = () => {
           and I believe the best security professionals understand both how
           to build things and how to break them.
         </motion.p>
-
+       <motion.p variants={itemVariants} className='lg:hidden font-mono text-sm leading-relaxed'>
+          <br />
+            Cryptography researcher and full-stack developer pursuing an MSc in Cybersecurity at MTU Cork. My background spans constrained-device post-quantum encryption (published in IEEE Access, presented at Kaigi 25 at IIT Bombay) and software engineering at Xlancr. Today I focus on cloud security and threat detection—bridging how systems are built, broken, and defended.        </motion.p>
         {/* CTA Buttons */}
         <motion.div variants={itemVariants} className="flex flex-wrap gap-4 mt-8">
 

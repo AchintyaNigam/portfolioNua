@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import StarField from "@/components/StarField";
 import NovelSection from "@/components/literature/NovelSection";
 import AcademicSection from "@/components/literature/AcademicSection";
+import MediumSection from "@/components/literature/MediumSection";
 
 export default function LiteraturePage() {
   return (
@@ -25,6 +26,7 @@ export default function LiteraturePage() {
          <main className="relative z-10 w-full pt-20 flex flex-col">
            <NovelSection />
            <AcademicSection />
+           <MediumSection />
          </main>
        </div>
       </div>

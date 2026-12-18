@@ -22,7 +22,6 @@ export default function MusicPage() {
   const handleNext = () => {
     if (!currentTrack || !currentAlbum) return;
     const albumTracks = currentAlbum.tracks;
-    const albumTracks = currentAlbum.tracks;
     const currentIndex = albumTracks.findIndex(t => t.id === currentTrack.id);
     const nextIndex = (currentIndex + 1) % albumTracks.length;
     setCurrentTrackId(albumTracks[nextIndex].id);
@@ -30,6 +29,7 @@ export default function MusicPage() {
 
   const handlePrev = () => {
     if (!currentTrack || !currentAlbum) return;
+    const albumTracks = currentAlbum.tracks;
     const currentIndex = albumTracks.findIndex(t => t.id === currentTrack.id);
     const prevIndex = (currentIndex - 1 + albumTracks.length) % albumTracks.length;
     setCurrentTrackId(albumTracks[prevIndex].id);

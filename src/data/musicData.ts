@@ -122,7 +122,7 @@ export const albums: Album[] = [
     tracks: 
     [
       {
-          id: 901, title: "Dilruba", artist: "AM$H, Achintya Nigam", albumId: 9, audioSrc: "/music/audioTracks/Doomsday.mp3", duration: "2:50", coverSrc: "/music/albumArt/Doomsday.png"
+          id: 901, title: "Doomsday", artist: "AM$H, Achintya Nigam", albumId: 9, audioSrc: "/music/audioTracks/Doomsday.mp3", duration: "2:50", coverSrc: "/music/albumArt/Doomsday.png"
       }
     ]
   },

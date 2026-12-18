@@ -1,0 +1,16 @@
+{
+  "profileUrl": "https://medium.com/@achintyanigam2",
+  "posts": [
+    {
+      "id": "post-1",
+      "title": "Building SentinelID: Secure Document Management, AWS and API Security Testing",
+      "subtitle": "How I built and tested SentinelID for Security Bugs",
+      "excerpt": "Building an application is one thing. Building an application while thinking about how someone might misuse it is another.",
+      "publishDate": "Nov 2026",
+      "readTime": "14 min read",
+      "tags": ["Amazon Cognito", "AWS", "API Security", "Cloud Security"],
+      "coverImage": "/medium/sentinelID.webp",
+      "link": "https://medium.com/@achintyanigam2/building-sentinelid-secure-document-management-aws-and-api-security-testing-5794e2124ab7"
+    }
+  ]
+}

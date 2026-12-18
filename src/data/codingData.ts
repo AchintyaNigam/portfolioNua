@@ -60,6 +60,24 @@ export const experiences = [
 
 export const projects = [
   {
+    id: "proj5",
+    title: "CITA" ,
+    description: "CITA (Contextual Intelligence for Threat Awarness) is an AI-Driven, organisation-aware cyber threat intelligence orchestration framework for proactive cyber resilience. It uses n8n to orchestrate the collection of information from various threat intelligence sources like CISA KEV, NVD, NIST, NCSC, and based on the organisational context decides which vulnerabilities are relevant to the organisation. It uses an LLM (swappable, but currenly using Gemini) for decisions on the vulnerabilities and recommendations for the organisation. A separate python risk engine to calculate a risk score based on the risk-factor values determined by the LLM.",
+    details: "This project was made on for the final project for the AI for Cyber resilience course at MTU",
+    mediaType: "video",
+    mediaSrc: "https://www.youtube.com/embed/qqXRAZqf8nc?si=2q9vEy_43mtQYbfg",
+    link: "https://github.com/AchintyaNigam/CITA"
+  },
+  {
+    id:"proj4",
+    title: "SentinalID",
+    description: "A security-focused document management application built with Next.js, AWS Cognito, DynamoDB, and S3. SentinelID provides authenticated document upload, download and deletion with role-based access control, server-side session management, and a comprehensive security audit log.",
+    details: "SentinelID can be used as a template for building secure applications with AWS Cognito and logging.",
+    mediaType: "image",
+    mediaSrc: "https://github.com/AchintyaNigam/SentinelID/blob/master/docs/screenshots/landing-page.png?raw=true",
+    link: "https://github.com/AchintyaNigam/SentinelID.git"
+  },
+  {
     id: "proj1",
     title: "Dilithium on RP2350A",
     description: "This work demonstrates the feasibility of deploying CRYSTALS-Dilithium on resource-constrained dual-core microcontrollers using a lightweight multicore strategy on the RP2350A, achieving consistent speedups of up to 1.15× across operations while maintaining deterministic execution and strong security guarantees. Despite modest gains, the results validate coarse-grained parallelism under tight constraints, with secure zeroization adding no measurable overhead, and energy savings of ~5–13% driven purely by reduced runtime.",

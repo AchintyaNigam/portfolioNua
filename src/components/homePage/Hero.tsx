@@ -136,7 +136,7 @@ const Hero = ({ handleScrollDownClick }: { handleScrollDownClick: () => void }) 
             Musician
           </div>
           <div className="lg:text-3xl font-mono px-4 mt-4 sm:text-xl">
-            Developer
+            Engineer
           </div>
           <div className="lg:text-3xl font-mono px-4 mt-4 sm:text-xl">
             Author
